@@ -1,6 +1,7 @@
 import SwiftUI
+import CueCore
 
-@main struct MyApp: App {
+@main struct CueApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

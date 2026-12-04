@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode: per-user state. Shared schemes live in xcshareddata/ and are committed.
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Archives and exports
+*.xcarchive
+*.ipa
+*.dSYM.zip
+
+# Claude Code: personal settings
+.claude/settings.local.json
